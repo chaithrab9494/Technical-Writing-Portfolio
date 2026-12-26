@@ -37,3 +37,11 @@ The formula bar displays the content or formula of the selected cell.
 ## Conclusion
 
 Microsoft Excel is a useful tool for data management, calculations and reporting. Understanding its basic components is the first step towards using Excel effectively.
+
+## Excel Interface
+
+The following image shows the main components of the Microsoft Excel interface.
+
+![Microsoft Excel Interface](screenshots/excel-interface.png)
+
+*Figure 1: Main components of the Microsoft Excel interface.*
