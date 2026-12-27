@@ -17,6 +17,9 @@ Follow these steps:
 **Expected Result:**
 
 The entered information will appear in the selected cells.
+![Data Entry](screenshots/data-entry.png)
+
+*Figure 6: Entering student information into Excel cells.*
 
 ## 3.2 Editing Cell Contents
 
@@ -33,6 +36,7 @@ Follow these steps:
 
 The cell will display the updated information.
 
+
 ## 3.3 Copying and Pasting Data
 
 Copy and paste options help users duplicate information between cells.
@@ -48,6 +52,7 @@ Follow these steps:
 
 The selected data will be copied to the destination cells.
 
+
 ## 3.4 Using AutoFill
 
 AutoFill is used to automatically fill cells with a series of values or copy formulas.
@@ -62,6 +67,10 @@ Follow these steps:
 **Expected Result:**
 
 Excel will automatically fill the selected cells based on the entered value or pattern.
+
+![Data Entry](screenshots/autofill.png)
+
+*Figure 7: autofill till 10 row .*
 
 ## 3.5 Formatting Cells
 
@@ -87,6 +96,10 @@ Common formatting options include:
 
 The selected cells will display the applied formatting.
 
+![Data Entry](screenshots/cell-formatting.png)
+
+*Figure 8: Cell Formatting( Bold, Border, Fill Color).*
+
 ## 3.6 Adjusting Row Height and Column Width
 
 Excel allows users to change row height and column width to display information clearly.
@@ -101,6 +114,9 @@ Follow these steps:
 **Expected Result:**
 
 The row height or column width will be adjusted.
+![Data Entry](screenshots/row-column-adjustment.png)
+
+*Figure 9: Adjusting Marks Column.*
 
 ## Conclusion
 
