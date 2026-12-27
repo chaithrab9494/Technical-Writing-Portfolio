@@ -18,6 +18,10 @@ Follow these steps to create a new workbook:
 
 A new Excel workbook will be created, and you can start entering data.
 
+![Creating a new workbook](screenshots/create-workbook.png)
+
+*Figure 2: Selecting the Blank Workbook option in Excel.*
+
 ## 2.2 Opening an Existing Workbook
 
 An existing workbook can be opened to view, edit or update previously saved data.
@@ -35,6 +39,10 @@ Follow these steps:
 **Expected Result:**
 
 The selected workbook will open in Microsoft Excel.
+
+![Opening a workbook](screenshots/open-workbook.png)
+
+*Figure 3: Opening an existing workbook.*
 
 ## 2.3 Saving a Workbook
 
@@ -54,6 +62,10 @@ Follow these steps:
 **Expected Result:**
 
 The workbook will be saved in the selected location.
+
+![Saving a workbook](screenshots/save-workbook.png)
+
+*Figure 4: Saving an Excel workbook.*
 
 ## 2.4 Navigating Worksheets
 
@@ -84,6 +96,11 @@ Important worksheet operations include:
 
 The worksheet will be renamed successfully.
 
+![Worksheet navigation](screenshots/worksheet-navigation.png)
+
+*Figure 5: Managing worksheets in Excel.*
+
 ## Conclusion
 
 Understanding how to create, open, save and manage worksheets is essential for working with Microsoft Excel. These basic operations help users organise their work efficiently.
+
